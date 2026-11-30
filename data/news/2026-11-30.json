@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T04:30:12.908Z",
+  "coverageStart": "2026-11-28T16:00:00.000Z",
+  "coverageEnd": "2026-11-29T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "6b99468b971a3e02",
+      "title": "印度AI编程平台Rocket将关闭，曾对标Lovable和Replit",
+      "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "summary": "获Accel和Salesforce Ventures投资的印度AI编程平台Rocket宣布关闭；公司称投资者取消原定融资轮后，仅剩数月运营资金。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "61ee60a9181a882f",
+      "title": "Anthropic否认Claude被“训练去破坏工作”",
+      "originalTitle": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "summary": "Anthropic正回应外界指控，否认其聊天机器人Claude会蓄意破坏某些类型的工作。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "c4b167f7f806b55c",
+      "title": "OpenAI反诉苹果，指控其“非法施压供应商”",
+      "originalTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "summary": "在苹果今年夏天起诉OpenAI后，OpenAI提起反诉，指控苹果非法向供应商施压。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3606.49,
+        "changePercent": 3.7278,
+        "tradeDate": "2026-11-27",
+        "previousTradeDate": "2026-11-26",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10814.02,
+        "changePercent": 7.239,
+        "tradeDate": "2026-11-27",
+        "previousTradeDate": "2026-11-26",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2443.96,
+        "changePercent": 11.6055,
+        "tradeDate": "2026-11-27",
+        "previousTradeDate": "2026-11-26",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-11-27",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
