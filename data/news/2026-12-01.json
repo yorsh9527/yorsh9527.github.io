@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T12:09:24.586Z",
+  "coverageStart": "2026-11-29T16:00:00.000Z",
+  "coverageEnd": "2026-11-30T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "03f5a2031dd52d2c",
+      "title": "Anthropic推迟下一代模型，Amodei呼吁立法放缓前沿AI",
+      "originalTitle": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T15:59:45.000Z",
+      "summary": "Anthropic将下一代模型预训练推迟六周，Amodei呼吁立法放缓前沿AI；批评者称其游说和泄露草案另有说法。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "8c4623b15ddfa23a",
+      "title": "技嘉称在中国发现的英伟达服务器原发往马来西亚",
+      "originalTitle": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T15:45:19.000Z",
+      "summary": "技嘉表示，据报在中国发现的英伟达AI服务器最初是运往马来西亚客户的。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcb",
+      "title": "Granite Docling V2：面向端到端文档转换的紧凑视觉语言模型",
+      "originalTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "summary": "来源仅提供标题，未给出更多细节；标题显示该模型主打紧凑视觉语言模型与端到端文档转换。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "fa8f94516a7e5965",
+      "title": "苹果与新闻出版商达成合作，让Siri AI更有用",
+      "originalTitle": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T15:05:53.000Z",
+      "summary": "在其他AI公司因使用新闻内容面临诉讼之际，苹果正与主要媒体品牌及地方媒体建立合作。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5b43472e4ef28bd1",
+      "title": "这家初创公司用AI从太空预测建筑和桥梁坍塌",
+      "originalTitle": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T14:23:06.000Z",
+      "summary": "Caelus Space利用AI和卫星图像检测结构的微小位移，以预测建筑和桥梁坍塌风险。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "47b335b0ec6b5a99",
+      "title": "下一代CPU初创公司Nuvacore估值达22亿美元",
+      "originalTitle": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T14:11:43.000Z",
+      "summary": "成立八个月的Nuvacore完成由Coatue领投的2亿美元A轮融资，估值达22亿美元。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "08fba4038b5b168c",
+      "title": "AutoFA：迈向有针对性的AI改进",
+      "originalTitle": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face",
+      "publishedAt": "2026-11-30T13:56:10.000Z",
+      "summary": "来源仅提供标题，未给出更多细节；标题显示研究主题为面向目标化的AI改进。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6855631a00d3def1",
+      "title": "亚马逊推出AI原生Docs、Sheets和Slides，挑战微软和谷歌",
+      "originalTitle": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30T13:47:50.000Z",
+      "summary": "AWS称这些工具中的AI代理Quick可在文档、表格和幻灯片中主动参与工作。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6852b0c2f6764cdd",
+      "title": "边缘AI奇境漫游",
+      "originalTitle": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "summary": "来源仅提供标题，未给出更多细节，无法判断具体内容。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "8d9145221ffc47cf",
+      "title": "新模型帮助AI与人类更有效协作",
+      "originalTitle": "A new model helps AI and humans team up effectively",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+      "source": "MIT AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "summary": "MIT研究人员开发系统，判断AI协助何时可能提升或损害人类表现，并提供改进协作的指导。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "ae1e2b094076044e",
+      "title": "从智能隐形眼镜到智能绷带，科技正更贴近人体",
+      "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "summary": "两家初创公司探索可穿戴技术新前沿，将电子器件直接置于人眼和皮肤上。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "112d25bcea387f34",
+      "title": "无论怎么用AI，都别用来偷偷录制约会",
+      "originalTitle": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "summary": "一名对冲基金经理为优化恋爱追求，竟秘密录制约会过程。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3674.49,
+        "changePercent": 1.8855,
+        "tradeDate": "2026-11-30",
+        "previousTradeDate": "2026-11-27",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 11153.74,
+        "changePercent": 3.1415,
+        "tradeDate": "2026-11-30",
+        "previousTradeDate": "2026-11-27",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2542.18,
+        "changePercent": 4.0189,
+        "tradeDate": "2026-11-30",
+        "previousTradeDate": "2026-11-27",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-11-30",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
