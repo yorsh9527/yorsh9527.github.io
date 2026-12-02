@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T18:28:39.926Z",
+  "coverageStart": "2026-12-01T16:00:00.000Z",
+  "coverageEnd": "2026-12-02T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "b63be8ae138dbd99",
+      "title": "推出 MolmoWeb 2：用强化学习推进开放视觉网页智能体",
+      "originalTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "summary": "标题介绍 MolmoWeb 2，称其通过强化学习推进开放的视觉网页智能体；来源未提供更多细节。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "8d911eb36001a8ea",
+      "title": "EVA-Bench 走向多语言：英语分数无法说明什么",
+      "originalTitle": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-02T15:06:47.000Z",
+      "summary": "标题称 EVA-Bench 已走向多语言，并讨论英语评分未反映的内容；摘要未提供具体结果或数据。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "b2e297b851d6969d",
+      "title": "OpenAI 向 ChatGPT Plus 推出 Dots 智能体",
+      "originalTitle": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T14:35:00.000Z",
+      "summary": "OpenAI 向 ChatGPT Plus 推出 Dots 智能体，并同步更新 ChatGPT 移动应用设计，增加 Dots 标签页。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "48e73841b742e248",
+      "title": "AWS 首次将 Anthropic Claude 引入本地部署",
+      "originalTitle": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "summary": "AWS 将 Claude 纳入其全托管 AI Factories 基础设施选项，使 Anthropic 首次能把 Claude 部署到客户数据中心。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "eb890834b9db8071",
+      "title": "信实 Jio 与埃森哲成立 4.8 亿美元合资企业，瞄准美国企业 AI 市场",
+      "originalTitle": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T13:01:50.000Z",
+      "summary": "该合资企业将利用信实业务开发和测试 AI 产品，并借助埃森哲全球客户群进行销售。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "50927a770eb83096",
+      "title": "Motional 在拉斯维加斯推出无人驾驶服务",
+      "originalTitle": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "summary": "现代汽车集团多数持股的 Motional 通过 Uber 在拉斯维加斯推出完全无人驾驶的 robotaxi 服务。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "155d82526fe9c0d3",
+      "title": "红杉、Index 与 Bessemer 投资 Ora 7500 万美元，押注网站为 AI 智能体做好准备",
+      "originalTitle": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "summary": "Ora 成立仅六个月估值达 4.35 亿美元，正与 Google、Anthropic 和 OpenAI 合作开展 AI 智能体研究。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "019b4423fc9b0bdf",
+      "title": "持续发酵的黄仁勋风波：时间线",
+      "originalTitle": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T23:45:58.000Z",
+      "summary": "来源摘要称，这是英伟达联合创始人兼 CEO 黄仁勋辞职与复职后事件的最新时间线；未提供更多细节。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "0f0a03a9cc046df3",
+      "title": "现在可以通过对 Apple Watch 说话来使用 Claude",
+      "originalTitle": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T23:25:16.000Z",
+      "summary": "新的 Apple Watch 专用 Claude 应用允许用户通过简单语音命令与聊天机器人交互。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "613560cffec55174",
+      "title": "儿童、AI 与聊天机器人",
+      "originalTitle": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-01T22:00:00.000Z",
+      "summary": "在今年的 Arthur Miller 科学与伦理讲座上，专家讨论了 AI 对儿童、儿童设备及其行为的影响。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "1fa1935d31dccbd0",
+      "title": "一种新型记忆机制帮助机器人学习复杂技能",
+      "originalTitle": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-01T21:35:00.000Z",
+      "summary": "该方法利用大型视觉语言模型教小型模型记住机器人周围环境的关键细节，使机器人反应更快、更善于随机应变。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "a6ccc727bec6311a",
+      "title": "SpaceX 计划每年将价值 190 亿美元的芯片送入太空",
+      "originalTitle": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T21:31:12.000Z",
+      "summary": "SpaceX 与英伟达披露了马斯克未来 Starmind 星座的芯片配置；摘要未提供更多技术细节。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3667.76,
+        "changePercent": 0.398,
+        "tradeDate": "2026-12-02",
+        "previousTradeDate": "2026-12-01",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 11062.43,
+        "changePercent": 0.5542,
+        "tradeDate": "2026-12-02",
+        "previousTradeDate": "2026-12-01",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2484.3,
+        "changePercent": 0.616,
+        "tradeDate": "2026-12-02",
+        "previousTradeDate": "2026-12-01",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-02",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
