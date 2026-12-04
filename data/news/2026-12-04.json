@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T22:17:52.745Z",
+  "generatedAt": "2026-12-04T11:40:11.537Z",
   "coverageStart": "2026-12-02T16:00:00.000Z",
   "coverageEnd": "2026-12-03T16:00:00.000Z",
   "status": "ok",
@@ -13,24 +13,24 @@
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face",
       "publishedAt": "2026-12-03T15:55:32.000Z",
-      "summary": "标题显示Molmo 3致力于将3D理解与定位能力引入开放视觉语言模型；除标题外无更多信息。",
+      "summary": "仅提供标题，摘要信息不足；标题显示该模型聚焦3D理解与定位（grounding）能力。",
       "category": "模型与研究",
       "summaryType": "ai"
     },
     {
       "id": "c3acc5dacdc840ae",
-      "title": "沃伦抨击英伟达黄仁勋涉对华芯片销售及与特朗普关系",
+      "title": "沃伦抨击英伟达黄仁勋对华芯片销售及与特朗普的关系",
       "originalTitle": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
       "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03T15:48:02.000Z",
-      "summary": "参议员伊丽莎白·沃伦批评英伟达CEO黄仁勋的对华芯片销售、涉嫌欺骗及其与特朗普政府的关系，称此事涉及国家安全和政治腐败。",
+      "summary": "参议员伊丽莎白·沃伦批评英伟达CEO黄仁勋对华芯片销售、涉嫌欺骗及与特朗普政府的关系，称此事涉及国家安全与政治腐败。",
       "category": "行业动态",
       "summaryType": "ai"
     },
     {
       "id": "1e09a476ae1eea9e",
-      "title": "Dew推出带AI代理的新浏览器，对标Arc",
+      "title": "Dew推出新网页浏览器：带AI代理的Arc替代品",
       "originalTitle": "Dew’s new web browser is an Arc alternative with AI agents",
       "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
       "source": "TechCrunch AI",
@@ -41,45 +41,45 @@
     },
     {
       "id": "ab588bf038e29935",
-      "title": "重组之际，Automattic收购WordPress AI设计工具",
+      "title": "重组之际，Automattic为WordPress收购AI设计工具",
       "originalTitle": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03T14:20:33.000Z",
-      "summary": "Automattic在重组期间收购AI设计工具Miles；该工具由Andy Peatling打造，其此前创办的BuddyPress也曾被Automattic收购。",
+      "summary": "Automattic收购AI设计工具Miles；该工具由Andy Peatling打造，其此前创办的BuddyPress也曾被Automattic收购。",
       "category": "行业动态",
       "summaryType": "ai"
     },
     {
       "id": "cbe7fe7c43bf2c42",
-      "title": "VisionPsy2：推动端侧视觉语言模型进入10亿参数以下区间",
+      "title": "VisionPsy2：推动端侧视觉语言模型进入亚10亿参数前沿",
       "originalTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "source": "Hugging Face",
       "publishedAt": "2026-12-03T05:01:31.000Z",
-      "summary": "标题显示VisionPsy2聚焦端侧视觉语言模型的10亿参数以下方向；除标题外无更多信息。",
+      "summary": "仅提供标题，摘要信息不足；标题显示其聚焦端侧视觉语言模型的亚10亿参数方向。",
       "category": "模型与研究",
       "summaryType": "ai"
     },
     {
       "id": "98225834297b63c0",
-      "title": "OpenAI与SpaceX达成新协议后撤销对Cursor的切断",
+      "title": "OpenAI在与SpaceX达成新协议后撤销对Cursor的切断",
       "originalTitle": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03T02:10:36.000Z",
-      "summary": "标题称OpenAI在与SpaceX达成新协议后，改变此前切断Cursor的决定；摘要称尽管两家公司领导人过往关系波折，OpenAI最终未放弃Cursor。",
+      "summary": "尽管两家公司领导人过往关系波折，OpenAI在与SpaceX达成新协议后决定不再弃用Cursor。",
       "category": "行业动态",
       "summaryType": "ai"
     },
     {
       "id": "92c8a776335a37be",
-      "title": "伯尼·桑德斯称AI为“国家紧急状态”，呼吁国会防止人类灾难",
+      "title": "伯尼·桑德斯宣布AI为“国家紧急状态”，呼吁国会防止人类灾难",
       "originalTitle": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02T20:46:53.000Z",
-      "summary": "桑德斯警告AI风险并呼吁国会采取行动，背景是国会山高度关注AI，英伟达CEO黄仁勋正面向多位议员作证。",
+      "summary": "桑德斯发出警告之际，AI正成为国会焦点，英伟达CEO黄仁勋正在多个立法者面前作证。",
       "category": "行业动态",
       "summaryType": "ai"
     },
@@ -107,12 +107,12 @@
     },
     {
       "id": "f171c9b3b361ab4d",
-      "title": "英伟达CEO黄仁勋听证会一言以蔽之：不妙",
+      "title": "英伟达CEO黄仁勋听证会一言以蔽之：糟糕",
       "originalTitle": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
       "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02T16:55:23.000Z",
-      "summary": "报道称黄仁勋在12小时闭门作证中承认芯片流向中国，并作证称JD Vance曾施压英伟达董事会让其复职。",
+      "summary": "黄仁勋在12小时闭门作证中承认芯片流向中国，并称JD·万斯曾向英伟达董事会施压要求其复职。",
       "category": "行业动态",
       "summaryType": "ai"
     },
@@ -148,7 +148,7 @@
         "changePercent": -0.2461,
         "tradeDate": "2026-12-03",
         "previousTradeDate": "2026-12-02",
-        "provider": "东方财富 / AKShare"
+        "provider": "腾讯财经 / AKShare"
       },
       {
         "code": "399006.SZ",
@@ -157,7 +157,7 @@
         "changePercent": -0.7966,
         "tradeDate": "2026-12-03",
         "previousTradeDate": "2026-12-02",
-        "provider": "东方财富 / AKShare"
+        "provider": "腾讯财经 / AKShare"
       }
     ],
     "tradeDate": "2026-12-03",
