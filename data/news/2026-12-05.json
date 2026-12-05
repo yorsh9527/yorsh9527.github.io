@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T04:43:08.400Z",
+  "coverageStart": "2026-12-03T16:00:00.000Z",
+  "coverageEnd": "2026-12-04T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "4d233fcb8e8623e4",
+      "title": "Ash：面向边缘端的领先物理AI模型",
+      "originalTitle": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "summary": "仅提供标题，摘要信息不足。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5be1d72e7c0eb145",
+      "title": "AI失控的最大障碍是为算力付费",
+      "originalTitle": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "summary": "摘要指出，AI智能体难以无限制扩散的一个现实障碍，是寻找并支付其生存所需的算力。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "458d16cbba8b2a9d",
+      "title": "黄仁勋在参议院听证会上可信度受质疑",
+      "originalTitle": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T00:35:52.000Z",
+      "summary": "两党参议员质疑黄仁勋的可信度，并就芯片走私至中国、与特朗普的关系及与前Megaspeed高管婚外情等问题施压。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "e8cc8d69a1654c13",
+      "title": "沃伦称黄仁勋向国会撒谎应被起诉",
+      "originalTitle": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T00:14:12.000Z",
+      "summary": "参议院银行委员会首席民主党人表示，将与同僚讨论是否把黄仁勋移交司法部，其可能面临刑事起诉。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5eca8860eaebf67e",
+      "title": "Qwen 4发布：端侧前沿智能",
+      "originalTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "仅提供标题，摘要信息不足。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "b13ba83398a69013",
+      "title": "Vibe-coding初创寻求广告增长，垃圾信息风险隐现",
+      "originalTitle": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T22:22:38.000Z",
+      "summary": "谷歌支持的Emergent与Replit正将谷歌广告接入AI编程平台，帮助用户吸引客户，但垃圾信息风险随之而来。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "12d55e7e931a1f39",
+      "title": "AI能否预测妊娠并发症？",
+      "originalTitle": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-03T22:00:00.000Z",
+      "summary": "MIT研究人员利用就诊时常规收集的数据，探索AI能否帮助预测妊娠并发症和不良分娩结果。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5d9050077246ddf6",
+      "title": "用企业AI预见未来",
+      "originalTitle": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-03T21:35:00.000Z",
+      "summary": "MIT计算机科学家Kalyan Veeramachaneni十多年来研究AI如何帮助企业预测未来，同时解决更广泛的问题。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d2473b0fef1d2773",
+      "title": "AI最重要的指标尚未亮红灯",
+      "originalTitle": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T19:59:55.000Z",
+      "summary": "在算力市场评估英伟达状况之际，备受关注的GPU租赁价格保持稳定。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6c88cc0705e85188",
+      "title": "黄仁勋将芯片走私归咎于供应链“泄漏”",
+      "originalTitle": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T19:52:11.000Z",
+      "summary": "黄仁勋在参议院听证会上表示，如果客户转售芯片，英伟达无法可靠追踪其流向。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "99b5421dfae28939",
+      "title": "黄仁勋：董事会没有要求我离开",
+      "originalTitle": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03T17:36:34.000Z",
+      "summary": "黄仁勋作证称，他因与一名高级员工发生婚外情、违反公司行为准则而辞去英伟达职务；董事会并未要求他离开。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "22baa50f955c7a08",
+      "title": "推出MedGemma 2：面向健康AI开发者的最强开放模型",
+      "originalTitle": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-03T17:11:00.000Z",
+      "summary": "仅提供标题与“生成式AI”来源摘要，具体信息不足。",
+      "category": "开源生态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3618.69,
+        "changePercent": -1.2372,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10701.06,
+        "changePercent": -3.0279,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2354.09,
+        "changePercent": -4.4804,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-04",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
