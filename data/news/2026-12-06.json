@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T04:16:43.931Z",
+  "coverageStart": "2026-12-04T16:00:00.000Z",
+  "coverageEnd": "2026-12-05T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "39c310c23ba3fb01",
+      "title": "英伟达在SEC新文件中归咎自身管理层，黄仁勋调查持续",
+      "originalTitle": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "summary": "英伟达在解释季报延迟时，将问题指向“高层基调”。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "8070e13f8298167d",
+      "title": "OpenAI年化收入据报徘徊在500亿美元",
+      "originalTitle": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "summary": "据报OpenAI年化收入约为500亿美元，季度收入停滞；公司称两款新前沿模型出现计费问题，广告收入可能改善。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "805c523ed4bf278e",
+      "title": "台积电因芯片需求旺盛向亚利桑那工厂追加1000亿美元",
+      "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "summary": "台积电将向其亚利桑那州新芯片工厂再投入1000亿美元，称芯片需求旺盛。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "01d91e532b58ddf3",
+      "title": "Apollo Research高管称OpenAI限制独立评估者",
+      "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T21:02:42.000Z",
+      "summary": "Apollo Research高管表示，OpenAI在实验室接待独立评估者的试点已引发投诉。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d62c8719f3858e8c",
+      "title": "黄仁勋作证反而让英伟达的麻烦更大",
+      "originalTitle": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-04T18:52:15.000Z",
+      "summary": "黄仁勋赴国会作证，试图平息芯片走私报道，但效果适得其反。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "e7551dee97c1f938",
+      "title": "承诺调优：无需标注理由训练推理模型",
+      "originalTitle": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-04T16:05:12.000Z",
+      "summary": "标题显示一种无需人工标注推理依据来训练推理模型的方法；来源仅标注“General Science”，信息有限。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3618.69,
+        "changePercent": -1.2372,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10701.06,
+        "changePercent": -3.0279,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2354.09,
+        "changePercent": -4.4804,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-04",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
