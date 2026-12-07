@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T04:34:22.662Z",
+  "coverageStart": "2026-12-05T16:00:00.000Z",
+  "coverageEnd": "2026-12-06T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "30dcb36e482c6904",
+      "title": "OpenAI与Anthropic称新发现的密码学漏洞“并非紧迫威胁”",
+      "originalTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "summary": "两家公司联合声明讨论近期研究，该研究似引发联邦安全机构警觉，称漏洞不构成直接威胁。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5b5935909a686805",
+      "title": "YouTube称将把“完全由AI生成”的音轨排除在订阅分成之外",
+      "originalTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "summary": "YouTube未删除或完全取消AI生成音乐的变现资格，但将其排除在订阅支付之外。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d713d88d2fef15b8",
+      "title": "黄仁勋在国会闭门作证时多次表示“不记得”",
+      "originalTitle": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "summary": "英伟达CEO黄仁勋在闭门听证中138次说“我不记得”，122次说“我不知道”。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3618.69,
+        "changePercent": -1.2372,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10701.06,
+        "changePercent": -3.0279,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2354.09,
+        "changePercent": -4.4804,
+        "tradeDate": "2026-12-04",
+        "previousTradeDate": "2026-12-03",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-04",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
