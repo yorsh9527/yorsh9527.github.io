@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T08:33:19.942Z",
+  "coverageStart": "2026-12-06T16:00:00.000Z",
+  "coverageEnd": "2026-12-07T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "659e4dfa9d3fb8ce",
+      "title": "OpenAI请求驳回校园枪击诉讼，法官驳回封存ChatGPT对话请求",
+      "originalTitle": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "summary": "OpenAI寻求驳回Tumbler Ridge校园枪击相关诉讼，否认法律责任；此前联邦法官拒绝其封存ChatGPT对话摘录的请求。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "1649b7dd8847e279",
+      "title": "特斯拉与SpaceX因估值分歧取消合并",
+      "originalTitle": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07T14:09:15.000Z",
+      "summary": "特斯拉表示，因估值分歧取消与SpaceX的合并，并解散为处理该合并而设立的特别委员会。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "93be3c001e0b5cd0",
+      "title": "Cohere更新开源转写模型并推出nano版本",
+      "originalTitle": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "summary": "Cohere更新开源转写模型，新增适合听写的语音清理模式，并发布nano版本。",
+      "category": "开源生态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "09471ae4077500be",
+      "title": "有AI的世界里，科学家意味着什么？",
+      "originalTitle": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "summary": "诺贝尔奖得主Demis Hassabis与MIT校长Sally Kornbluth对话，讨论AI改变科学发现的潜力。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "42799baf7de67689",
+      "title": "QIZ Security获1900万美元A轮融资，承诺加强加密",
+      "originalTitle": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07T13:00:00.000Z",
+      "summary": "QIZ Security完成1900万美元A轮融资，聚焦常被忽视的加密环节，承诺在网络安全焦虑中提供更好的加密。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d46886757902f8d6",
+      "title": "Harness Adapters现已面向所有人",
+      "originalTitle": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "summary": "仅提供标题，缺乏摘要信息，无法确认具体内容。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "2a85c7e34ed3dd7f",
+      "title": "Vibe-coding初创Anything关闭AI应用构建器",
+      "originalTitle": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "summary": "Anything在达到1亿美元估值一年后关闭AI应用构建器，并建议其应用构建客户迁移至竞争对手Replit。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "b6ed7718b1b90990",
+      "title": "《SNL》恶搞黄仁勋参议院听证会的“两党狠揍”",
+      "originalTitle": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "summary": "《SNL》讽刺黄仁勋参议院听证会上的两党激烈场面。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5a04c1dedaceb89b",
+      "title": "司法部长Todd Blanche认为英伟达未犯罪",
+      "originalTitle": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "summary": "美国司法部长Todd Blanche在多个周日新闻节目中为英伟达辩护，称不认为其有犯罪行为。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "91ae6dc2d53c57a8",
+      "title": "Pangram CEO：不应假装AI检测器“绝对可靠”",
+      "originalTitle": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "summary": "Pangram CEO Max Spero承认，将公司AI检测工具视为“绝对可靠”是错误的。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3600.62,
+        "changePercent": -0.4994,
+        "tradeDate": "2026-12-07",
+        "previousTradeDate": "2026-12-04",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10599.24,
+        "changePercent": -0.9515,
+        "tradeDate": "2026-12-07",
+        "previousTradeDate": "2026-12-04",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2301.07,
+        "changePercent": -2.2523,
+        "tradeDate": "2026-12-07",
+        "previousTradeDate": "2026-12-04",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-07",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
