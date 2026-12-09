@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:54:25.137Z",
+  "coverageStart": "2026-12-07T16:00:00.000Z",
+  "coverageEnd": "2026-12-08T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "67b290abbf9bd3da",
+      "title": "英伟达多次从记者处得知芯片转移问题",
+      "originalTitle": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T15:47:40.000Z",
+      "summary": "摘要称，许多高管似乎是通过《纽约时报》2025年10月的一篇报道才了解到Megaspeed的问题。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "8a866b97ebd47b05",
+      "title": "Roblox将AI游戏创作工具Build推向美国",
+      "originalTitle": "Roblox brings its AI game-creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T15:41:08.000Z",
+      "summary": "Roblox表示，Build已被超过130万玩家用于创建超过30万款游戏。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "846bd283e62fe1d9",
+      "title": "《纽约时报》起诉SpaceXAI，称其涉嫌用受版权保护作品训练Grok",
+      "originalTitle": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T15:01:22.000Z",
+      "summary": "《纽约时报》此前已对OpenAI、微软和Perplexity提起类似诉讼。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "50454235b460d28e",
+      "title": "Grubhub联合创始人AI餐饮订购创业公司Bites融资600万美元",
+      "originalTitle": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "summary": "Bites通过应用和ChatGPT等AI助手直接连接消费者与餐厅，试图颠覆在线餐饮订购和配送市场，减少对DoorDash、Uber Eats等第三方平台的依赖。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "e197f2b6f671a6ab",
+      "title": "Inco AI欲用AI智能体加速AI推理",
+      "originalTitle": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "summary": "成立六个月的Inco融资4500万美元，利用AI智能体让其他AI运行更快、更便宜；但因所需芯片昂贵且研究免费开放，公司押注自身工程经验保持领先。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "21baa3a3dd6fd4ff",
+      "title": "Hub平台上的后量子SSH",
+      "originalTitle": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "来源摘要为空，仅有标题，信息不足，无法提供更多摘要。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "f4bbeef1469b43de",
+      "title": "Instinct与DoorDash合作推进智能体主导配送",
+      "originalTitle": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "summary": "双方合作可能让AI代为下单，并进一步提升外卖配送的自动化程度。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "25e08989eeb469a0",
+      "title": "英伟达与北京监管机构的秘密协议帮助中国AI实验室追赶",
+      "originalTitle": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "summary": "DeepSeek称其在2024年训练前沿大模型时，使用了受英伟达与中国政府秘密协议约束的技术。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "99aa42efd920fcb4",
+      "title": "Suno推出新标签，欲重新定义AI生成音乐",
+      "originalTitle": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "summary": "该新标签并不表示创作过程中没有或极少使用AI。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3639.59,
+        "changePercent": 1.0823,
+        "tradeDate": "2026-12-08",
+        "previousTradeDate": "2026-12-07",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10768.18,
+        "changePercent": 1.5939,
+        "tradeDate": "2026-12-08",
+        "previousTradeDate": "2026-12-07",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2335.84,
+        "changePercent": 1.511,
+        "tradeDate": "2026-12-08",
+        "previousTradeDate": "2026-12-07",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-08",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
