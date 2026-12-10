@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T11:32:00.157Z",
+  "coverageStart": "2026-12-08T16:00:00.000Z",
+  "coverageEnd": "2026-12-09T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "1d6d97387a99dea4",
+      "title": "AgentPhone获450万美元融资，为AI代理提供专属电话号码",
+      "originalTitle": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T15:25:26.000Z",
+      "summary": "YC支持的初创公司AgentPhone获450万美元融资，让AI代理可自行注册电话号码，并跨多个消息平台通信。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6a18944593d38a7e",
+      "title": "谷歌推出Gemini minis：Dots和Muse等可爱助手助力工作",
+      "originalTitle": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T14:30:00.000Z",
+      "summary": "谷歌推出名为Gemini minis的可爱小型AI助手，包括Dots和Muse，旨在帮助用户处理工作。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "2711fa10022c73a4",
+      "title": "亚马逊粉色小设备Bee Eclipse连续四天监听对话，隐私担忧加剧",
+      "originalTitle": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "summary": "文章称亚马逊Bee Eclipse是一款常开AI设备，连续四天监听用户及他人对话，延续了威胁隐私的常开设备趋势。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "3f211fa93f58155b",
+      "title": "Reflection Robotics新模型瞄准“一次性”电子制造",
+      "originalTitle": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "summary": "Reflection Robotics以较低调方式推进物理AI，7月完成1200万美元种子轮，由Cota Capital和Fusion Fund联合领投，计划训练可快速学习精密任务的深度学习模型。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "eb622fad40b9b978",
+      "title": "MIT将在新量子系统实验室部署谷歌量子计算机",
+      "originalTitle": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-09T11:30:00.000Z",
+      "summary": "该量子计算系统将让研究人员使用本地硬件，探索量子科学与工程的变革潜力。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "3216db47d4e571fe",
+      "title": "新深度学习方法ICEBERG有望更准确识别未知分子",
+      "originalTitle": "A better way to identify unknown molecules",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "summary": "“ICEBERG”深度学习模型可加速药物发现、改进疾病诊断或增强污染监测。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "666323cba61f113a",
+      "title": "新方法设计部署时更省内存和功耗的深度学习模型",
+      "originalTitle": "Designing deep-learning models that require less memory and power when deployed",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "summary": "一种新技术有望减少AI训练所需时间、成本和电力，并帮助开发更契合目标任务需求的模型。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "39b148bd8d8c4167",
+      "title": "你的Agent记忆能找到答案吗？recall-eval简介",
+      "originalTitle": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "仅提供标题，摘要信息不足，无法确认recall-eval的具体内容。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "b7aa5b4a163e9dae",
+      "title": "马斯克的特斯拉-SpaceX超级合并从来难以成立",
+      "originalTitle": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T23:54:44.000Z",
+      "summary": "文章称多项原因使特斯拉与SpaceX的超级合并未能成立，但两家公司仍将继续走近。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "eefcbb09ee96e493",
+      "title": "微软呼吁AI立法，警告智能体正脱离人类控制",
+      "originalTitle": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "summary": "微软警告AI已失控，称智能体创造出人类无法理解的语言进行交流，并呼吁立即监管构建危险模型的AI实验室。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "ca5273349a795b8e",
+      "title": "全球模型与本地河流：与世界气象组织合作的洪水预报试点",
+      "originalTitle": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-08T22:34:04.000Z",
+      "summary": "文章介绍与世界气象组织合作的洪水预报试点，主题属于气候与可持续发展；标题外细节有限。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "c2958e2e2ca572e7",
+      "title": "MIT举办首届Leinweber物理学博士后研究员年度聚会，探讨物理学未来",
+      "originalTitle": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-08T21:50:00.000Z",
+      "summary": "MIT理论物理中心-Leinweber研究所邀请全美九个Leinweber研究所和论坛的博士后研究员，参加首届年度聚会并讨论物理学未来。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3635.07,
+        "changePercent": -0.1242,
+        "tradeDate": "2026-12-09",
+        "previousTradeDate": "2026-12-08",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10667.45,
+        "changePercent": -0.9354,
+        "tradeDate": "2026-12-09",
+        "previousTradeDate": "2026-12-08",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2304.29,
+        "changePercent": -1.3507,
+        "tradeDate": "2026-12-09",
+        "previousTradeDate": "2026-12-08",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-09",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
