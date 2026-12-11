@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T12:18:50.300Z",
+  "coverageStart": "2026-12-09T16:00:00.000Z",
+  "coverageEnd": "2026-12-10T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "047c12a4b764056e",
+      "title": "Sunflower推出AI邮件应用，旨在让收件箱更平静",
+      "originalTitle": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T15:20:13.000Z",
+      "summary": "Sunflower推出AI邮件应用，利用AI个性化收件箱、减少杂乱，并帮助用户以自己的语气回复邮件；公司已获得种子轮融资。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "33270ab39ee3c0db",
+      "title": "用Google Cloud TPU训练下一代Olmo",
+      "originalTitle": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T15:05:52.000Z",
+      "summary": "仅标题，信息不足，未提供训练细节、模型规模或进展。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "01eb3d304f435d29",
+      "title": "Nscale为Anthropic建设的数据中心暂停，受英伟达“紧缩”影响",
+      "originalTitle": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T14:58:02.000Z",
+      "summary": "据摘要，英伟达的紧缩时期似乎波及Nscale，后者称已暂停为Anthropic建设的数据中心施工。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "af138dc567380055",
+      "title": "Palantir前员工创办的Conduct估值达13.5亿美元，押注AI编程工具未覆盖领域",
+      "originalTitle": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "summary": "Conduct由Palantir前员工创办，估值在不到六个月内增长4.5倍；投资者押注其面向企业的AI驱动软件现代化方向。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "83f53d7fcbd43b0d",
+      "title": "QVAC TranscribePsy2：更准确的多语言语音识别，覆盖手机到GPU",
+      "originalTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "summary": "仅标题，信息不足，未提供准确率、语言数量或部署细节。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "fc1290c87b37f21e",
+      "title": "推理系统引导大模型选择最佳问题解决策略",
+      "originalTitle": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "summary": "新方法AlgoPilot旨在引导大模型应对机器人任务规划、供应链优化等多方面任务，帮助其选择更合适的问题解决策略。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "aca9324069f97c06",
+      "title": "Carl Pei：Nothing计划在AI可穿戴领域不止做挑战者",
+      "originalTitle": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T02:00:00.000Z",
+      "summary": "Carl Pei表示，Nothing在流程上还不是AI原生公司，他希望公司加快行动；公司计划在AI可穿戴领域扮演超越挑战者的角色。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "157522e8de9b10b3",
+      "title": "英伟达发布多项业务问题警告",
+      "originalTitle": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T00:38:14.000Z",
+      "summary": "英伟达在10-Q文件中列出多项业务警告与问题，涉及出口合规、中国销售以及neocloud相关困境。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "cfa192dac0f252fe",
+      "title": "Phonon TTS新增支持15种语言",
+      "originalTitle": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "仅标题，信息不足，未提供语言列表、音质或使用方式等细节。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "e139230d88f71be2",
+      "title": "利用开放模型加速Color的测试版开发",
+      "originalTitle": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "仅标题，信息不足，未说明Color的产品形态、所用开放模型或开发进展。",
+      "category": "开源生态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "361e2de483d07cc4",
+      "title": "为欧盟AI办公室的有害操纵评估提供开放、标准化报告",
+      "originalTitle": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "summary": "仅标题，信息不足，未提供报告框架、评估方法或实施主体等细节。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5bbdcb7ea144f6eb",
+      "title": "X前产品负责人创办信任基础设施初创公司Foil",
+      "originalTitle": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T22:26:39.000Z",
+      "summary": "Foil旨在帮助企业区分良性机器人与恶意机器人，应对智能体日益融入数字生活流程的趋势。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3652.71,
+        "changePercent": 0.4853,
+        "tradeDate": "2026-12-10",
+        "previousTradeDate": "2026-12-09",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10795.1,
+        "changePercent": 1.1966,
+        "tradeDate": "2026-12-10",
+        "previousTradeDate": "2026-12-09",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2339.31,
+        "changePercent": 1.5198,
+        "tradeDate": "2026-12-10",
+        "previousTradeDate": "2026-12-09",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-10",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
