@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T12:28:08.315Z",
+  "coverageStart": "2026-12-10T16:00:00.000Z",
+  "coverageEnd": "2026-12-11T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "e35f5455754c4721",
+      "title": "黄仁勋在国会又经历糟糕一天",
+      "originalTitle": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T15:59:27.000Z",
+      "summary": "众议员Pat Fallon对记者称：“我不知道这是犯罪行为还是极其严重的疏忽”，“总之没好事”。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "614cdcfa2c6d4773",
+      "title": "AI代理Instinct在退出WhatsApp前推出自有应用",
+      "originalTitle": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "summary": "Instinct推出自家应用；报道称其并非唯一被移出WhatsApp的AI代理，Twin等初创公司也面临同样情况。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "011107cbb7b9664c",
+      "title": "英伟达股价完全回吐“黄仁勋行情”涨幅",
+      "originalTitle": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T00:55:42.000Z",
+      "summary": "黄仁勋11月23日受到英雄般欢迎，不到三周后，英伟达股价几乎回吐了随之而来的全部涨幅。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "3b891474f1ec041d",
+      "title": "群体、个体、留言板与Artifactory：让群体对话何时有帮助？",
+      "originalTitle": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "仅有标题，未提供摘要，无法确定具体内容与结论。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5232e4b68b587092",
+      "title": "从Amazon S3到Hugging Face Buckets的PB级流式复制",
+      "originalTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "仅有标题，未提供摘要；可确认主题为从Amazon S3到Hugging Face Buckets的PB级流式复制。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "f556b4ec62ae5c11",
+      "title": "黄仁勋阻止英伟达芯片流用的计划",
+      "originalTitle": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T21:20:03.000Z",
+      "summary": "报道称，陷入争议的英伟达CEO黄仁勋本月第三次在国会作证，并介绍阻止英伟达芯片流用的计划。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "017c58d8b6d8bb81",
+      "title": "谷歌工程师因“AI发展鲁莽速度”辞职",
+      "originalTitle": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T21:14:59.000Z",
+      "summary": "在谷歌工作14年的工程师Jeff Klingner公开辞职，理由包括公司背离不开发AI武器的立场，以及“AI发展的鲁莽速度”。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "413991a54afca56a",
+      "title": "Nemotron模型背后的开放数据",
+      "originalTitle": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "summary": "仅有标题，未提供摘要；主题为Nemotron模型所依赖的开放数据。",
+      "category": "开源生态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "11ef95ff670bb277",
+      "title": "Chrome中的Gemini现可自动应用已保存的AI技能",
+      "originalTitle": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T18:49:39.000Z",
+      "summary": "Chrome现在可自动应用技能，用户可与Gemini聊天创建技能，并在指令旁添加参考文件。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "19da22fe1ca90469",
+      "title": "Instinct通过RCS将AI代理引入Google Messages",
+      "originalTitle": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T16:39:55.000Z",
+      "summary": "该AI助手通过与谷歌合作扩展触达，用户可通过RCS与其交互，无需下载新应用。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6ab5a7d659abe0f6",
+      "title": "Muse现已集成Adobe、HubSpot等更多商业平台",
+      "originalTitle": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "summary": "Muse已与Shopify、Slack等数十款商业应用合作，现将接入Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero和Zendesk。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3629.1,
+        "changePercent": -0.6464,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10684.36,
+        "changePercent": -1.0258,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2316.96,
+        "changePercent": -0.9554,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-11",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
