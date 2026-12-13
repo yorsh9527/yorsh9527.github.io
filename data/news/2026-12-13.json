@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T10:15:45.087Z",
+  "coverageStart": "2026-12-11T16:00:00.000Z",
+  "coverageEnd": "2026-12-12T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "6913132630c2d337",
+      "title": "Zoox联合创始人新项目：可变形的配送机器人",
+      "originalTitle": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "summary": "Tim Kentley-Klay联合创立的Hyprlabs表示，其商业模式旨在为顾客免除配送费。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "a2eb26cd40fb67a7",
+      "title": "SpaceX为其数据中心修建64英尺围墙，能否止住投诉？",
+      "originalTitle": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "summary": "SpaceX的Colossus数据中心因被指噪音扰民而遭诉讼，修建围墙或许能缓解问题。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "0ccddec4cba8231c",
+      "title": "十年：从一篇里程碑论文到一百万次AI眼科筛查",
+      "originalTitle": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-11T17:00:02.000Z",
+      "summary": "来源仅提供“健康与生物科学”标签，未给出论文或筛查项目的更多细节。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "b827c50a7456b365",
+      "title": "受SpaceX启发的热泵初创公司融资3.2亿美元，为数据中心降温",
+      "originalTitle": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "summary": "Karman称其HPU可搬运10兆瓦热量，替代五台传统冷水机组，同时少用10%电力。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "3ba506ed22e3b9ba",
+      "title": "性、毒品与安全许可：AI国有化面临的难题",
+      "originalTitle": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-11T16:05:06.000Z",
+      "summary": "美国官员正探索对AI的“软国有化”，但外国国籍、毒品使用和非传统生活方式可能使前沿AI研究者的安全许可复杂化。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3629.1,
+        "changePercent": -0.6464,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10684.36,
+        "changePercent": -1.0258,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2316.96,
+        "changePercent": -0.9554,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-11",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
