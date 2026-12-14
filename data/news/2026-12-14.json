@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:58:40.287Z",
+  "coverageStart": "2026-12-12T16:00:00.000Z",
+  "coverageEnd": "2026-12-13T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "2cc31cfc78850576",
+      "title": "研究发现俄罗斯方块类游戏可阻碍AI网络攻击",
+      "originalTitle": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "summary": "研究人员发现，类似俄罗斯方块的电子游戏可能成为应对AI驱动网络攻击威胁的非常规工具。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "448c1ad557ea839c",
+      "title": "谷歌据称可能暂停与数据标注初创公司Mercor合作",
+      "originalTitle": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "summary": "报道称，谷歌可能已暂停与数据标注初创公司Mercor的合作；该消息表面上与针对Mercor在华业务的指控无关。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "fc7346e1d133e05a",
+      "title": "前OpenAI与Anthropic安全人员呼吁立法约束前雇主",
+      "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "summary": "前OpenAI和Anthropic安全员工推动立法以放缓前沿AI开发，称实验室内部竞争压力削弱了AI安全保障。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "2137846223283e07",
+      "title": "OpenAI据报营收增长大幅放缓",
+      "originalTitle": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "summary": "据报道，OpenAI在11月未实现大部分营收目标。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3629.1,
+        "changePercent": -0.6464,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10684.36,
+        "changePercent": -1.0258,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2316.96,
+        "changePercent": -0.9554,
+        "tradeDate": "2026-12-11",
+        "previousTradeDate": "2026-12-10",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-11",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
