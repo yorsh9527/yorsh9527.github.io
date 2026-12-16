@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T17:01:00.483Z",
+  "generatedAt": "2026-12-16T10:17:43.466Z",
   "coverageStart": "2026-12-14T16:00:00.000Z",
   "coverageEnd": "2026-12-15T16:00:00.000Z",
   "status": "ok",
@@ -8,12 +8,12 @@
   "news": [
     {
       "id": "b0322f4778df8572",
-      "title": "Ash 在 8 GB Jetson 上驱动真实机械臂，技能来自仿真训练",
+      "title": "Ash 在 8GB Jetson 上驱动真实机械臂，技能来自仿真学习",
       "originalTitle": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "source": "Hugging Face",
       "publishedAt": "2026-12-15T15:47:52.000Z",
-      "summary": "标题称 Ash 能在 8 GB 显存的 Jetson 设备上运行真实机械臂，其技能通过仿真环境学习获得。来源未提供更多细节，具体方法与性能未知。",
+      "summary": "标题显示 Ash 通过仿真学习技能，并在 8GB Jetson 上驱动真实机械臂；原摘要为空，信息有限。",
       "category": "模型与研究",
       "summaryType": "ai"
     },
@@ -24,84 +24,95 @@
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "source": "Hugging Face",
       "publishedAt": "2026-12-15T15:13:08.000Z",
-      "summary": "标题指向表格基础模型的稳健性与领域自适应构建。来源未附摘要，具体方法、数据集与结果无法确认。",
+      "summary": "标题介绍构建稳健、领域自适应的表格基础模型；原摘要为空，信息有限。",
       "category": "模型与研究",
       "summaryType": "ai"
     },
     {
       "id": "6043eb3673f217d2",
-      "title": "英伟达据报暂停对华 AI 芯片出货",
+      "title": "英伟达据报暂停向中国出货部分 AI 芯片",
       "originalTitle": "Nvidia reportedly pauses AI chip shipments to China",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T15:11:14.000Z",
-      "summary": "据报道，英伟达正暂停向中国出货多款 AI 芯片，尽管依据现行美国出口管制法规，这些芯片在技术上仍被允许销售。",
+      "summary": "英伟达据报暂停向中国出货多款 AI 芯片，尽管按现行美国出口管制法律技术上仍可销售。",
       "category": "行业动态",
       "summaryType": "ai"
     },
     {
       "id": "8e3524aa5ac597c7",
-      "title": "Freebuff 融资 1500 万美元，押注广告为免费 AI 工具买单",
+      "title": "Freebuff 融资 1500 万美元，押注广告支撑免费 AI 工具",
       "originalTitle": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T14:00:00.000Z",
-      "summary": "Y Combinator 支持的 Freebuff 宣布融资 1500 万美元，称拥有 100 万用户和 750 万美元年化收入，并以广告模式支撑免费 AI 工具。",
+      "summary": "这家 Y Combinator 支持的初创公司称拥有 100 万用户，年运行率 750 万美元，押注广告为免费 AI 工具付费。",
       "category": "行业动态",
       "summaryType": "ai"
     },
     {
       "id": "e719e468787fec3b",
-      "title": "英国 CMA 要求 WhatsApp 允许其他 AI 代理，此前屏蔽 Instinct",
+      "title": "英国 CMA 要求 WhatsApp 允许其他 AI 代理接入",
       "originalTitle": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T12:41:58.000Z",
-      "summary": "英国竞争与市场管理局表示，在调查继续期间，Meta 须允许竞争对手的 AI 代理接入 WhatsApp；此前 Instinct 被屏蔽。",
+      "summary": "英国 CMA 表示，在调查继续期间，Meta 必须允许竞争对手的 AI 代理在 WhatsApp 上使用；此前 Instinct 被阻止。",
       "category": "行业动态",
       "summaryType": "ai"
     },
     {
       "id": "b9a90148188fac14",
-      "title": "Claude 现可在 iOS 和 Android 上创建小组件",
+      "title": "Claude 现支持在 iOS 和 Android 上创建小组件",
       "originalTitle": "Claude now lets you create widgets on iOS and Android",
       "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T12:24:20.000Z",
-      "summary": "Claude 支持为 iOS 和 Android 设备创建自定义小组件，相当于无需提交应用商店、在设备本地运行的小型应用。",
+      "summary": "公司称用户只需向 Claude 描述想要的小组件，它就会帮助生成一个。",
       "category": "产品与工具",
       "summaryType": "ai"
     },
     {
       "id": "49ed5ffadecc7592",
-      "title": "Neuralwatt 称可在不新建电厂的情况下将推理容量翻倍",
+      "title": "Neuralwatt 称无需新建电厂即可将推理容量翻倍",
       "originalTitle": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T12:00:00.000Z",
-      "summary": "Neuralwatt 称其软件可让现有数据中心承担两倍推理负载，而无需新增供电能力；具体实现方式与效果有待验证。",
+      "summary": "Neuralwatt 称其软件可让现有数据中心在不增加电力的情况下处理两倍推理负载。",
       "category": "产品与工具",
       "summaryType": "ai"
     },
     {
       "id": "c2212ada8cb53f00",
-      "title": "甲骨文回击 AI 空头：称 AI 建设到 2030 年资金充足",
+      "title": "甲骨文称 AI 建设到 2030 年资金充足",
       "originalTitle": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15T00:46:47.000Z",
-      "summary": "甲骨文表示其 AI 基础设施建设到 2030 年资金充足，但剩余履约义务也显示资本开支与收入之间存在差距。",
+      "summary": "甲骨文表示其 AI 建设到 2030 年“资金充足”，但剩余履约义务显示资本支出与收入之间仍存在差距。",
       "category": "行业动态",
       "summaryType": "ai"
     },
     {
+      "id": "1e8315f87ebad291",
+      "title": "Diffusers.js 发布：在浏览器本地生成图像、视频和音乐",
+      "originalTitle": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "summary": "标题介绍 Diffusers.js，可在浏览器中进行本地图像、视频和音乐生成；原摘要为空，信息有限。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
       "id": "b8d15c129b8995d5",
-      "title": "Phonon 缩小体积：开源三个 12 MB 至 22 MB 的文本转语音模型",
+      "title": "Phonon 开源三款文本转语音模型，体积 12MB 至 22MB",
       "originalTitle": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "url": "https://huggingface.co/blog/phonon-small",
       "source": "Hugging Face",
       "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "Phonon 开源三个文本转语音模型，体积在 12 MB 至 22 MB 之间。来源未提供模型架构、语言与评测信息。",
+      "summary": "Phonon 开源三款文本转语音模型，体积介于 12MB 到 22MB；原摘要为空，信息有限。",
       "category": "开源生态",
       "summaryType": "ai"
     },
@@ -112,7 +123,7 @@
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-14T20:41:52.000Z",
-      "summary": "Perplexity 以 350 亿美元估值完成融资，英伟达参与投资；报道称其转向企业级 AI 的策略正在奏效。",
+      "summary": "Perplexity 以 350 亿美元估值完成融资，英伟达参与投资；摘要称其转向企业 AI 的策略正在奏效。",
       "category": "行业动态",
       "summaryType": "ai"
     },
@@ -123,18 +134,7 @@
       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-14T19:38:11.000Z",
-      "summary": "Skydive 支持用户直接对 OpenAI 模型说话来控制电脑，提供高速的语音交互式计算机操作能力。",
-      "category": "产品与工具",
-      "summaryType": "ai"
-    },
-    {
-      "id": "9659f4d373095724",
-      "title": "苹果称 Siri Recap 和 Live Rewind 不会随最新软件更新推出",
-      "originalTitle": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14T19:32:28.000Z",
-      "summary": "苹果表示这两项功能不会随最新软件更新上线，公司将继续完善音频智能功能，同时在各应用和设备上推出新的 Siri AI 工具。",
+      "summary": "Skydive 允许用户通过直接对 OpenAI 模型说话来控制电脑，实现高速语音控制的计算机使用。",
       "category": "产品与工具",
       "summaryType": "ai"
     }
@@ -168,7 +168,7 @@
         "changePercent": 0.2807,
         "tradeDate": "2026-12-15",
         "previousTradeDate": "2026-12-14",
-        "provider": "腾讯财经 / AKShare"
+        "provider": "东方财富 / AKShare"
       }
     ],
     "tradeDate": "2026-12-15",
