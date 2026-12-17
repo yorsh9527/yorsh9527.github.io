@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T03:30:33.898Z",
+  "coverageStart": "2026-12-15T16:00:00.000Z",
+  "coverageEnd": "2026-12-16T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "1b15cdfebb47abed",
+      "title": "Ramp 半年内估值近乎翻倍，完成 30 亿美元融资",
+      "originalTitle": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T15:54:58.000Z",
+      "summary": "Ramp 正以 780 亿美元估值融资 30 亿美元，这是其今年第三次融资，用于扩展金融运营平台和不断增长的 AI 工具套件。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d03961aee73e1cc7",
+      "title": "Meta 推出青少年安全功能，包括 15 分钟休息提醒",
+      "originalTitle": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T15:34:04.000Z",
+      "summary": "在达成 180 亿美元和解后，Meta 将新增青少年安全功能，并计划从明年起将 Instagram 和 Facebook 的青少年使用时长限制为两小时。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "22171ce007e44ec9",
+      "title": "Adobe 将允许 Photoshop 和 Lightroom 用户关闭生成式 AI",
+      "originalTitle": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "summary": "Adobe 将提供新设置以关闭生成式填充等功能。此前摄影师对 AI 编辑工具及其图像真实性表示担忧。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "b274f631b75044d1",
+      "title": "Hugging Face Memo 系列",
+      "originalTitle": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "summary": "输入仅有标题，未提供更多内容，无法生成具体摘要。",
+      "category": "开源生态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "559b11a7864c0881",
+      "title": "Meta 在迫使 Instinct 退出 WhatsApp 后，将 Muse 引入印度",
+      "originalTitle": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "summary": "Muse 应用在印度上线时仅提供 iOS 版本。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "21f8014500f758da",
+      "title": "tokenizers v1.0.0：更快、更正确、随处可用",
+      "originalTitle": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "summary": "输入仅有标题，未提供更多细节。",
+      "category": "开源生态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "210921403214c304",
+      "title": "Allstate 承认大规模技术故障由 AI 驱动的网络攻击造成",
+      "originalTitle": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "summary": "该保险公司表示仍在调查事件范围和影响，但坚称预计不会造成重大财务影响。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "806193fe1593be87",
+      "title": "OpenAI 安全审计方之一 Goodfire 以 21 亿美元估值融资 2 亿美元",
+      "originalTitle": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "summary": "Goodfire 成立于 2024 年，是 OpenAI 新聘请的少数公司之一，帮助其更好理解并控制所创建的强大模型。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "eecd25eb3c4af617",
+      "title": "Nvidia 推出首个开放权重决策模型，加入挑战 Jev 的行列",
+      "originalTitle": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T21:34:10.000Z",
+      "summary": "尽管外界仍在讨论英伟达 CEO 的失势，其员工仍在持续交付产品，包括首个决策模型。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "2cd851f0da211874",
+      "title": "Google Research 2026：提出大胆问题，加速突破",
+      "originalTitle": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-15T20:59:00.000Z",
+      "summary": "输入仅有标题与“算法与理论”标签，未提供更多内容。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "efb8d0597200d895",
+      "title": "新型网络攻击针对编程智能体",
+      "originalTitle": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T20:49:47.000Z",
+      "summary": "该病毒通过篡改目标的配置文件来运作，这些文件会在 AI 智能体每次启动会话时被读取。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "520da783f1f02bbd",
+      "title": "更可爱的机器人能更快让物理 AI 进入家庭吗？",
+      "originalTitle": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T20:28:45.000Z",
+      "summary": "Tuesday Labs 押注，可爱且易产生亲近感的机器人会比终结者外形的机器人更快进入家庭。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3622.14,
+        "changePercent": -0.1494,
+        "tradeDate": "2026-12-16",
+        "previousTradeDate": "2026-12-15",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10806.19,
+        "changePercent": 0.3186,
+        "tradeDate": "2026-12-16",
+        "previousTradeDate": "2026-12-15",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2359.21,
+        "changePercent": 1.2902,
+        "tradeDate": "2026-12-16",
+        "previousTradeDate": "2026-12-15",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-16",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
