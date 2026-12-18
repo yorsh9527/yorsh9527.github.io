@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T02:41:52.528Z",
+  "coverageStart": "2026-12-16T16:00:00.000Z",
+  "coverageEnd": "2026-12-17T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "a12bc9dd0fdde736",
+      "title": "前沿实验室未向安全研究者开放聊天机器人测试",
+      "originalTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T15:21:16.000Z",
+      "summary": "AI安全研究者称，若前沿实验室不提供更多访问权限，他们无法判断聊天机器人对用户心理健康是否安全。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "e8802cddc07290ff",
+      "title": "卢特尼克就Megaspeed延迟作证，参议员追问“谁知道什么、何时知道”",
+      "originalTitle": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "summary": "美商务部长卢特尼克在参议院银行委员会就英伟达相关丑闻作证；参议员追问，在四个机构敦促行动后，商务部为何仍延迟将Megaspeed列入黑名单。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "c15a5e33bf07a7d9",
+      "title": "Higgsfield如何围绕AI视频构建高速增长业务",
+      "originalTitle": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "summary": "Higgsfield联合创始人讲述这家AI视频初创公司快速增长的动力，以及公司计划如何保持对竞争对手的领先。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "cde4124590239b2e",
+      "title": "Meta的Muse现已能生成图像和视频",
+      "originalTitle": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "summary": "Meta的Muse智能体用户现在可以生成图像和视频，并在Meta旗下多个社交应用间分享；这可能带来更多假日季AI生成内容。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "7fbfe78b4ab79ceb",
+      "title": "前AI研究员指OpenAI和Anthropic为竞争降低安全标准",
+      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "summary": "前OpenAI和Anthropic研究员的宣誓陈述引发质疑：商业压力、员工财务激励和激烈竞争，是否削弱了两家公司自我监管AI安全实践的能力。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "995fb32450b59999",
+      "title": "描绘AI评估生态系统：专业性、可及性与开放性",
+      "originalTitle": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "仅提供标题，未提供摘要，信息不足，无法进一步概述其内容。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "41ca1e71c1d1023b",
+      "title": "SmolSwarm：通过自蒸馏学习协作",
+      "originalTitle": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "仅提供标题，未提供摘要，信息不足，无法进一步概述其方法或结论。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "3c21eefd68205009",
+      "title": "谷歌推出首个专用前沿网络安全模型Titanium",
+      "originalTitle": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T22:01:11.000Z",
+      "summary": "谷歌称Titanium是其首个专用前沿网络安全模型，能力显著，并已用于帮助研究人员发现关键系统中的零日漏洞。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "266182f0f7259897",
+      "title": "构建应对疾病暴发的全球韧性",
+      "originalTitle": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-16T21:50:44.000Z",
+      "summary": "来源摘要仅给出“Earth AI”，信息不足，无法进一步概述其内容。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "fbae1bb278ce51c4",
+      "title": "多州总检察长称无需新法即可约束前沿AI",
+      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "summary": "四位州总检察长援引长期存在的过失、公共妨害等法律，试图阻止潜在危险的前沿AI开发，而非等待立法者通过新的安全立法。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3616.04,
+        "changePercent": -0.1684,
+        "tradeDate": "2026-12-17",
+        "previousTradeDate": "2026-12-16",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10813.23,
+        "changePercent": 0.0651,
+        "tradeDate": "2026-12-17",
+        "previousTradeDate": "2026-12-16",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2366.47,
+        "changePercent": 0.3077,
+        "tradeDate": "2026-12-17",
+        "previousTradeDate": "2026-12-16",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-17",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
