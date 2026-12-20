@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T02:20:10.328Z",
+  "coverageStart": "2026-12-18T16:00:00.000Z",
+  "coverageEnd": "2026-12-19T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "d28fc1877bc1c49f",
+      "title": "a16z明星投资人Martin Casado：不必恐惧AI安全末日",
+      "originalTitle": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "summary": "Andreessen Horowitz的AI投资人Martin Casado表示，尽管他对AI有诸多担忧，但网络安全并不在其中。具体内容摘要未展开。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5600f3c41c060f45",
+      "title": "EFF呼吁Google允许所有人关闭搜索中的AI，并推出移除AI的扩展插件",
+      "originalTitle": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "summary": "数字权利组织EFF呼吁Google让用户可关闭搜索中的AI功能，同时推出一款免费浏览器扩展，用于移除Google和Bing中的AI生成摘要。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "64e711f047d971ae",
+      "title": "欧洲搜索数据共享强制令为何会危及用户隐私",
+      "originalTitle": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "summary": "标题指出欧洲的搜索数据共享强制要求可能带来用户隐私风险。来源摘要仅标注栏目标签“Machine Intelligence”，没有更多细节可供说明。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "f7a0e2eee2b39cf8",
+      "title": "Anthropic希望控制AI发展步伐，华尔街却在押注加速",
+      "originalTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "summary": "华尔街预计Anthropic收入可达万亿美元；同时，Anthropic、安全研究人员和立法者都在推动限制越来越强大的AI模型的研发速度。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "c42093e44f560e9b",
+      "title": "用Gemini发现数学证明",
+      "originalTitle": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "summary": "标题称Gemini被用于数学证明的发现。来源摘要仅标注“Algorithms & Theory”，没有提供具体方法、成果或验证情况的细节。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "8581291c60b6bb20",
+      "title": "突破瓶颈：用Model Specializer快速进行AI原型开发",
+      "originalTitle": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-18T16:53:57.000Z",
+      "summary": "标题称可借助Model Specializer进行快速的AI原型开发，以突破瓶颈。来源摘要仅标注栏目“Health & Bioscience”，没有给出更多具体信息。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "89e5ed66400dbe23",
+      "title": "OpenAI为ChatGPT增加实时视频对话功能",
+      "originalTitle": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "用户可通过手机摄像头向ChatGPT展示周围环境，从而基于自己所看到的内容获得回答。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "74bd76d907156f1c",
+      "title": "Concerto Biosciences利用微生物群落的力量",
+      "originalTitle": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summary": "这家由校友创立的初创公司推出一款手机大小的芯片，已分析7500万种不同的微生物组合，以帮助开发治疗方案和其他产品。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3619.74,
+        "changePercent": 0.1023,
+        "tradeDate": "2026-12-18",
+        "previousTradeDate": "2026-12-17",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10722.55,
+        "changePercent": -0.8386,
+        "tradeDate": "2026-12-18",
+        "previousTradeDate": "2026-12-17",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2338.39,
+        "changePercent": -1.1866,
+        "tradeDate": "2026-12-18",
+        "previousTradeDate": "2026-12-17",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-18",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
