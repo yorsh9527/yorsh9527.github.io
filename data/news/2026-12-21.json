@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T02:37:00.284Z",
+  "coverageStart": "2026-12-19T16:00:00.000Z",
+  "coverageEnd": "2026-12-20T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "eea2e5520836a5ec",
+      "title": "FAA举报人称AI部署令空管人员困惑沮丧",
+      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "summary": "美国联邦航空管理局一名空管人员称，名为SMART的AI工具仓促整合，令其同事“困惑且沮丧”。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "dee0a60b25195ed2",
+      "title": "Anthropic限制AI研究是为安全还是打压对手？",
+      "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "summary": "有观点质疑Anthropic限制AI研究是出于安全还是削弱竞争对手；Anthropic称“我们预计这种做法不受欢迎”。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3619.74,
+        "changePercent": 0.1023,
+        "tradeDate": "2026-12-18",
+        "previousTradeDate": "2026-12-17",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10722.55,
+        "changePercent": -0.8386,
+        "tradeDate": "2026-12-18",
+        "previousTradeDate": "2026-12-17",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2338.39,
+        "changePercent": -1.1866,
+        "tradeDate": "2026-12-18",
+        "previousTradeDate": "2026-12-17",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-18",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
