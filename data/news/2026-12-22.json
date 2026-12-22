@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T04:09:25.863Z",
+  "coverageStart": "2026-12-20T16:00:00.000Z",
+  "coverageEnd": "2026-12-21T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "2284c5388eab7a5b",
+      "title": "AI代理Instinct现可浏览亚马逊，但结账需使用Alexa",
+      "originalTitle": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "亚马逊与Instinct合作开展代理式商务，但亚马逊的安排让Alexa参与结账环节。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5a897c6247453921",
+      "title": "OpenAI认为“困惑度”或可为AI设限，研究人员看到盲点",
+      "originalTitle": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T14:34:10.000Z",
+      "summary": "困惑度可用来准确衡量前沿AI模型能力，但研究人员指出其中存在盲点，事情并非如此简单。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "1502e7ab6d694745",
+      "title": "印度占星应用下载量超约会应用，AI助力增长",
+      "originalTitle": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "summary": "印度占星应用下载量在1月至11月同比增长超100%，约会应用下载量下降15%，AI带来助力。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "3c8ab643b440952f",
+      "title": "《沙丘》导演称影片中没有使用AI",
+      "originalTitle": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "summary": "《沙丘》导演表示影片中没有使用AI，并称若AI取代人类创造力就会有问题。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "4792c1bb8f4a321a",
+      "title": "美国参议院通过新的芯片出口管制",
+      "originalTitle": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "summary": "美国参议院通过新的芯片出口管制法案，众议院可能于周一审议。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "3856b089fcb2acaa",
+      "title": "提莫西·查拉梅SNL收尾呼吁AI护栏",
+      "originalTitle": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T17:26:34.000Z",
+      "summary": "提莫西·查拉梅第四次主持《周六夜现场》，在结尾爆粗口并呼吁AI行业设置护栏。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "e31198c1f048eeac",
+      "title": "a16z的Martin Casado深耕AI，正打造自己的“西部世界”",
+      "originalTitle": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20T16:10:00.000Z",
+      "summary": "Martin Casado全面投入AI，正打造受《西部世界》启发的持久世界，并把住宅交给Grokbot打造“科学怪人”式家居。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3624.26,
+        "changePercent": 0.1249,
+        "tradeDate": "2026-12-21",
+        "previousTradeDate": "2026-12-18",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10833.03,
+        "changePercent": 1.0304,
+        "tradeDate": "2026-12-21",
+        "previousTradeDate": "2026-12-18",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2365.32,
+        "changePercent": 1.1516,
+        "tradeDate": "2026-12-21",
+        "previousTradeDate": "2026-12-18",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-21",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
