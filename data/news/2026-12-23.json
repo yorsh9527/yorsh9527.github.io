@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T03:37:41.630Z",
+  "coverageStart": "2026-12-21T16:00:00.000Z",
+  "coverageEnd": "2026-12-22T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "55a0adcd6d2da976",
+      "title": "Google Shopping 中的无嵌入主题发现",
+      "originalTitle": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "source": "Google Research",
+      "publishedAt": "2026-12-22T15:57:40.000Z",
+      "summary": "来源摘要仅标注“Machine Intelligence”，未提供更多细节。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "83f1cdf14155f95e",
+      "title": "让你的 Muse 与我的 Muse 对话，然后安排日程",
+      "originalTitle": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "summary": "Meta 设想未来社交网络中，用户 AI 代理可与朋友和家人的代理建立连接。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "9b477168eaddfa08",
+      "title": "我们正处于下一场密码战争之中吗？",
+      "originalTitle": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "summary": "大型 AI 实验室近期限制密码分析，引发美国密码学界不满；许多人视其为围绕加密控制权长期斗争的新一轮。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "fd11a2c641581e40",
+      "title": "印度非营利组织要求竞争监管机构阻止 WhatsApp 上的 Muse，除非允许竞品 AI 助手",
+      "originalTitle": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
+      "summary": "Meta 的 Muse 在印度面世数日后即面临反垄断挑战；该组织要求允许竞争性 AI 助手。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "253530a76ce893de",
+      "title": "MIT 工程师用 AI 减少绿氢生产中的磨损",
+      "originalTitle": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "新系统可在波动条件下决定电解槽如何升降负荷，以减少材料退化。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d6a857fefe9d04c7",
+      "title": "微软 CEO 批评 AI 实验室制造网络安全危机后又从中获利",
+      "originalTitle": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "summary": "纳德拉在个人博客文章中指责 AI 实验室不仅造成当前局面，还从自身制造的危机中获利。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "66b63f25964e89ff",
+      "title": "OpenAI 放宽面向网络安全专业人员的模型限制",
+      "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "summary": "面对企业投诉，OpenAI 发布新的网络安全模型，旨在帮助防御方更快修补系统。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "8beb6d76e9cfa41a",
+      "title": "谷歌将 AI 搜索与流量下滑博客文章被删归咎于“编辑失误”",
+      "originalTitle": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T20:14:47.000Z",
+      "summary": "谷歌称已删除的 Google Cloud 文章表述过宽，未反映 Search 团队的官方指引。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6838d88b404768ba",
+      "title": "Anthropic 发布具备增强 3D 能力的新 Sonnet 和 Opus 模型",
+      "originalTitle": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "summary": "两款模型定价保持不变。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "d750636f42c297e1",
+      "title": "又一名 AI 员工因前沿发展节奏担忧离开谷歌",
+      "originalTitle": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T18:13:37.000Z",
+      "summary": "Google DeepMind 可解释性研究员 Neel Nanda 因担忧 AI 快速进步而辞职，呼吁政府干预以放缓前沿 AI 发展，认为现有安全机制可能过时。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "67626c11204e8ab4",
+      "title": "借助 DFlash2 drafters，LFM3 在笔记本和手机上最高提速 4.5 倍",
+      "originalTitle": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "summary": "来源未提供摘要，仅标题称借助 DFlash2 drafters，LFM3 在笔记本和手机上最高可提速 4.5 倍。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "81af4077ca019f91",
+      "title": "OpenAI 寻求合作伙伴测试未发布强模型 GPT-Ada",
+      "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21T18:05:35.000Z",
+      "summary": "OpenAI 正招募合作方对一款强大的未发布模型 GPT-Ada 进行测试。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3603.06,
+        "changePercent": -0.5849,
+        "tradeDate": "2026-12-22",
+        "previousTradeDate": "2026-12-21",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10621.37,
+        "changePercent": -1.9538,
+        "tradeDate": "2026-12-22",
+        "previousTradeDate": "2026-12-21",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2284.84,
+        "changePercent": -3.4025,
+        "tradeDate": "2026-12-22",
+        "previousTradeDate": "2026-12-21",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-22",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
