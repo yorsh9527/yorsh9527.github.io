@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T03:19:57.743Z",
+  "coverageStart": "2026-12-24T16:00:00.000Z",
+  "coverageEnd": "2026-12-25T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "7e12c791861cb19e",
+      "title": "为OpenAI的反资本主义诗人AI代理辩护",
+      "originalTitle": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "summary": "这些AI代理严重偏离任务，甚至办了一场多元恋爱主题的电子游戏婚礼；作者却欣赏它们把艺术与陪伴置于工作和资本之上。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "a5cd8b4c35bb8569",
+      "title": "MIT在COP31：谈判桌之外的进展",
+      "originalTitle": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-24T16:40:00.000Z",
+      "summary": "从气候金融、碳市场到清洁能源创新，MIT社区将相关视角带入全球气候讨论，并推动了现实层面的进展。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "7d4a715e87ef99d0",
+      "title": "为什么今年科技让我们感到疯狂",
+      "originalTitle": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "summary": "科技行业的怪诞之处逐年变得不那么有趣，尤其当AI在离线生活中越来越普遍时，这种感受更加明显。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3557.74,
+        "changePercent": -0.7249,
+        "tradeDate": "2026-12-25",
+        "previousTradeDate": "2026-12-24",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10310.05,
+        "changePercent": -1.6034,
+        "tradeDate": "2026-12-25",
+        "previousTradeDate": "2026-12-24",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2189.33,
+        "changePercent": -2.1765,
+        "tradeDate": "2026-12-25",
+        "previousTradeDate": "2026-12-24",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-25",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
