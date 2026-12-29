@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:54:54.761Z",
+  "coverageStart": "2026-12-27T16:00:00.000Z",
+  "coverageEnd": "2026-12-28T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "30bce7bad3c21c42",
+      "title": "特朗普警告共和党人：芯片出口法案将使对台攻击“不可避免”",
+      "originalTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "据报道，代表特朗普发出的信息警告国会共和党人，新的芯片出口管制“最终可能真的引发第三次世界大战”，并称相关法案会让对台攻击变得“不可避免”。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "5677e413727ce4aa",
+      "title": "谷歌称正为 Gemini 增加防护措施，防止其削弱密码学安全",
+      "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "summary": "谷歌表示正为 Gemini 增加防护措施，以防模型能力被用于削弱密码学安全；摘要指出，科技公司以安全为由限制 AI 模型能力往往是颇具争议的决定。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "feac6f0f4d6c1a52",
+      "title": "亚太地区以高网络安全警戒状态结束 2026 年",
+      "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "summary": "亚太地区以高网络安全警戒状态结束 2026 年：中国支付行业疑遭 AI 辅助攻击，区域内一连串数据泄露事件使数百万人的个人信息面临风险。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3553.67,
+        "changePercent": -0.1144,
+        "tradeDate": "2026-12-28",
+        "previousTradeDate": "2026-12-25",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10274.88,
+        "changePercent": -0.3411,
+        "tradeDate": "2026-12-28",
+        "previousTradeDate": "2026-12-25",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2194.4,
+        "changePercent": 0.2316,
+        "tradeDate": "2026-12-28",
+        "previousTradeDate": "2026-12-25",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-28",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
