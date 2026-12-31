@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T03:51:57.797Z",
+  "coverageStart": "2026-12-29T16:00:00.000Z",
+  "coverageEnd": "2026-12-30T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "abdceff32b3e1f27",
+      "title": "如何关闭 Google Docs 中的 AI 弹窗",
+      "originalTitle": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "summary": "介绍让 Google Docs 中烦人的“write with Gemini”弹窗消失所需采取的操作。",
+      "category": "产品与工具",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6786eb116754e9ca",
+      "title": "Meta 公开鼓吹 AI 乐观论调，首席 AI 官私下另有说法",
+      "originalTitle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "summary": "报道称 Meta 对外长期宣传 AI 的乐观叙事，但其首席 AI 官 Alexandr Wang 在私下呈现了不同看法。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "2db4cf3b9fa8c837",
+      "title": "我们深挖、追问、发布：2026 年最喜爱的独家报道",
+      "originalTitle": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "summary": "盘点团队在网络安全与国防、AI、电动车与自动驾驶、风险投资及气候科技等领域的一组独家报道。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "aedbdae572fdea41",
+      "title": "小鹏 CEO：人形机器人盈利能力或超过汽车业务",
+      "originalTitle": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "summary": "小鹏创始人兼 CEO 何小鹏对 TechCrunch 表示，预计公司人形机器人业务将在三到四年内比汽车业务带来更多利润。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "21022bb6a336fa50",
+      "title": "英伟达自 2023 年以来最大的初创投资：从 AI 实验室到机器人",
+      "originalTitle": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "summary": "过去几年，英伟达凭借丰厚资金投资了 100 多家 AI 初创公司，文章梳理了这家半导体巨头规模最大的几笔投资。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3583.57,
+        "changePercent": 0.5914,
+        "tradeDate": "2026-12-30",
+        "previousTradeDate": "2026-12-29",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10324.18,
+        "changePercent": 0.0617,
+        "tradeDate": "2026-12-30",
+        "previousTradeDate": "2026-12-29",
+        "provider": "东方财富 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2195.34,
+        "changePercent": -0.1882,
+        "tradeDate": "2026-12-30",
+        "previousTradeDate": "2026-12-29",
+        "provider": "东方财富 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-30",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
