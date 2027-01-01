@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T04:00:16.095Z",
+  "coverageStart": "2026-12-30T16:00:00.000Z",
+  "coverageEnd": "2026-12-31T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "source",
+  "news": [],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3610.97,
+        "changePercent": 0.7646,
+        "tradeDate": "2026-12-31",
+        "previousTradeDate": "2026-12-30",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10497.77,
+        "changePercent": 1.6814,
+        "tradeDate": "2026-12-31",
+        "previousTradeDate": "2026-12-30",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2227.2,
+        "changePercent": 1.4513,
+        "tradeDate": "2026-12-31",
+        "previousTradeDate": "2026-12-30",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-31",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
