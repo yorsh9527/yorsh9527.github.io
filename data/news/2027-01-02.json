@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:41:27.528Z",
+  "coverageStart": "2026-12-31T16:00:00.000Z",
+  "coverageEnd": "2027-01-01T16:00:00.000Z",
+  "status": "ok",
+  "summaryStatus": "ai",
+  "news": [
+    {
+      "id": "3e567ddae446f2b8",
+      "title": "AI 或正提出连专家都感到陌生的数学",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "summary": "有观点认为，AI 可能开始提出自己的设想，其中包括一种专家也感到陌生的新数学。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    },
+    {
+      "id": "6d27551caca93306",
+      "title": "AI 墓地：未能成功的项目与初创公司清单",
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "summary": "从苹果多次推迟的 Siri AI 到 OpenAI 混乱的“超级应用”发布，该清单梳理已关闭或未达预期的 AI 项目与初创公司。",
+      "category": "行业动态",
+      "summaryType": "ai"
+    },
+    {
+      "id": "50dd9c0c8210964b",
+      "title": "AI 方法或助聚变能获得更强磁体",
+      "originalTitle": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT AI",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "summary": "MIT 研究人员开发出一种方法，可模拟超导磁体中的微观结构缺陷；这类磁体使更小的聚变反应堆成为可能。",
+      "category": "模型与研究",
+      "summaryType": "ai"
+    }
+  ],
+  "market": {
+    "status": "ok",
+    "provider": "AKShare（公开日线数据）",
+    "indices": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3610.97,
+        "changePercent": 0.7646,
+        "tradeDate": "2026-12-31",
+        "previousTradeDate": "2026-12-30",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10497.77,
+        "changePercent": 1.6814,
+        "tradeDate": "2026-12-31",
+        "previousTradeDate": "2026-12-30",
+        "provider": "腾讯财经 / AKShare"
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2227.2,
+        "changePercent": 1.4513,
+        "tradeDate": "2026-12-31",
+        "previousTradeDate": "2026-12-30",
+        "provider": "腾讯财经 / AKShare"
+      }
+    ],
+    "tradeDate": "2026-12-31",
+    "message": "最近可用交易日收盘快照；涨跌幅按同一来源相邻交易日收盘价计算，非实时行情。",
+    "warnings": []
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "status": "ok"
+    },
+    {
+      "name": "Google Research",
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch AI",
+      "status": "ok"
+    },
+    {
+      "name": "MIT AI",
+      "status": "ok"
+    }
+  ],
+  "warnings": []
+}
